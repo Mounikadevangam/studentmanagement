@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>StudentHub</h2>
+    <p class="menu-title">MENU</p>
+    <a class="active" href="#">Dashboard</a>
+    <a href="#">Students</a>
+    <a href="#">Courses</a>
+    <a href="#">Settings</a>
+    <div class="sidebar-bottom">Student Management App</div>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome to Student Management System</p>
+        </div>
+        <div class="profile">Admin</div>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Total Students</h3>
+            <h2>250</h2>
+            <p>Registered students</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Courses</h3>
+            <h2>12</h2>
+            <p>Available courses</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Students</h3>
+            <h2>220</h2>
+            <p>Currently enrolled</p>
+        </div>
+    </section>
+
+    <section class="student-section">
+
+        <div class="section-header">
+            <div>
+                <h2>Student Records</h2>
+                <p>Manage your student information</p>
+            </div>
+
+            <button onclick="alert('Add Student feature can be connected to Java later')">
+                + Add Student
+            </button>
+        </div>
+
+        <input type="text" placeholder="Search students..." class="search">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Mounika</td>
+                    <td>mounika@gmail.com</td>
+                    <td>Java Full Stack</td>
+                    <td><span class="status">Active</span></td>
+                    <td><button class="edit">Edit</button>
+                    <button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Rahul</td>
+                    <td>rahul@gmail.com</td>
+                    <td>Python</td>
+                    <td><span class="status">Active</span></td>
+                    <td><button class="edit">Edit</button>
+                    <button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Priya</td>
+                    <td>priya@gmail.com</td>
+                    <td>Java</td>
+                    <td><span class="status">Active</span></td>
+                    <td><button class="edit">Edit</button>
+                    <button class="delete">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>104</td>
+                    <td>Arjun</td>
+                    <td>arjun@gmail.com</td>
+                    <td>Web Development</td>
+                    <td><span class="status">Active</span></td>
+                    <td><button class="edit">Edit</button>
+                    <button class="delete">Delete</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
+</div>
+
+</body>
+</html>
